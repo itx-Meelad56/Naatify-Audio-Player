@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dosis:wght@200..800&family=Exile&family=Fugaz+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Miniver&family=Norican&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(223, 250, 215);
+    height: 100vh;
+    overflow: hidden;
+    width: 98vw;
+}
+
+nav {
+    font-family: 'Ubuntu', sans-serif;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    height: 65px;
+    background-color: rgb(8, 197, 8);
+    color: white;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+nav ul li {
+    padding: 0 12px;
+}
+
+nav .brand img {
+    width: 350px;
+    padding: 0 8px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+
+.container {
+    min-height: 65vh;
+    color: white;
+    background-color: green;
+    font-family: 'Varela Round', sans-serif;
+    display: flex;
+    margin: 120px auto 0 auto;
+    width: 70%;
+    border-radius: 12px;
+    padding: 34px;
+    background-image: url(images/bg.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bottom {
+    position: fixed;
+    height: 130px;
+    background-color: rgb(8, 197, 8);
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+    width: 98.9vw;
+}
+
+.icons {
+    margin-top: 14px;
+}
+
+.icons i {
+    cursor: pointer;
+    font-size: 30px;
+    margin-right: 10px;
+}
+
+#myProgressBar {
+    width: 80vw;
+    cursor: pointer;
+}
+
+.naatItemContainer {
+    margin-top: 60px;
+}
+
+.naatItems {
+    min-height: 50px;
+    display: flex;
+    background-color: white;
+    color: black;
+    margin: 12px 0;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+}
+
+.naatItems img {
+    width: 43px;
+    margin: 0 23px;
+    border-radius: 34px;
+}
+
+.timeStamp {
+    margin: 0 23px;
+}
+
+
+.timeStamp i {
+    cursor: pointer;
+}
+
+.naatInfo {
+    position: absolute;
+    left: 10vw;
+    font-family: 'Varela Round', sans-serif;
+}
+
+.naatInfo img {
+    width: 42px;
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+}
+
+@media (max-width:1200px) {
+    .container {
+        margin: 100px auto 0 auto;
+    }
+}
+
+@media (max-width:970px) {
+    .container {
+        width: 90%;
+    }
+}
+
+
+@media (max-width:591px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .naatName {
+        font-size: 12px;
+    }
+
+    .timeStamp {
+        margin: 0 10px 0 5px;
+    }
+
+    .naatItems img {
+        margin: 0 5px 0 10px;
+        width: 35px;
+    }
+
+    .naatListPlay {
+        font-size: 12px;
+    }
+
+    .naatInfo {
+        bottom: 10px;
+        text-align: center;
+    }
+}
+
+@media (max-width:382px) {
+    h1 {
+        font-size: 20px;
+    }
+
+    .naatName {
+        font-size: 12px;
+        width: 115px;
+        text-align: center;
+    }
+}
