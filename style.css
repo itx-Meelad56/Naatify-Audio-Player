@@ -21,7 +21,7 @@ nav ul {
     display: flex;
     list-style: none;
     height: 65px;
-    background-color: rgb(8, 197, 8);
+   background-color: rgb(8, 197, 8);
     color: white;
     align-items: center;
     position: fixed;
@@ -70,7 +70,7 @@ nav .brand img {
     align-items: center;
     color: white;
     flex-direction: column;
-    width: 98.9vw;
+    width: 100vw;
 }
 
 .icons {
